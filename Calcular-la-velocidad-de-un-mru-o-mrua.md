@@ -5,7 +5,7 @@ Este programa se basa en las ecuaciones  físicas de los movimientos rectilíneo
 _Este es el código y se basa en utilizar **condicionales y operadores relacionales.**_
 
 
-//Nombre: Ana Dueñas
+
 
 
 
@@ -35,3 +35,5 @@ printf("Programa para calcular velocidades en mru y mrua \n");
 		else printf(" Se trata de un mru\n Siendo la velocidad %f /%f, la velocidad es:%fm/s\n",espacio,tiempo, velocidad);//
 	system("PAUSE");
 }
+
+_//Ana Dueñas_
