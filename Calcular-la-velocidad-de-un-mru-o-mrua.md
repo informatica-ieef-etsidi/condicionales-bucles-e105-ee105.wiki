@@ -1,6 +1,6 @@
 ##  PROGRAMA PARA CALCULAR LA VELOCIDAD DE UN MRU O UN MRUA
 
-Este programa se basa en las ecuaciones  físicas de los movimientos rectilíneos. Gracias al dato aceleración. El programa es capaz de diferenciar los dos movimientos. Si la aceleración es igual a 0, se aplica la ecuación del mru, en cambio si ésta es distinta se aplica la ecuación del mrua. Además, el programa es capaz de interpretar el signo de la aceleración y decidir si el cuerpo esta acelerando o frenando.
+Este programa se basa en las ecuaciones  físicas de los movimientos rectilíneos. Gracias al dato aceleración el programa es capaz de diferenciar los dos movimientos. Si la aceleración es igual a 0, se aplica la ecuación del mru, en cambio si esta es distinta, se aplica la ecuación del mrua. Además, el programa es capaz de interpretar el signo de la aceleración y decidir si el cuerpo esta acelerando o frenando.
 
 _Este es el código y se basa en utilizar **condicionales y operadores relacionales.**_
 
