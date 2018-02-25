@@ -1,4 +1,4 @@
-# Creador: Gonzalo Sánchez Delgado Matrícula: 54201
+# Creador: Gonzalo Sánchez Delgado 
 
 #include <stdio.h>
 #include <stdlib.h>
